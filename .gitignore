@@ -1,0 +1,17 @@
+# Cartelle di build di CMake e CLion
+cmake-build-*/
+build/
+
+# File di configurazione locale di CLion / JetBrains
+.idea/
+
+# File oggetto ed eseguibili compilati
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# File temporanei di sistema
+.DS_Store
+Thumbs.db
