@@ -15,3 +15,6 @@ build/
 # File temporanei di sistema
 .DS_Store
 Thumbs.db
+
+# File di configurazione CMake
+CMakeLists.txt
